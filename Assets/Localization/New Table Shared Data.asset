@@ -1,0 +1,728 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: New Table Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: New Table
+  m_TableCollectionNameGuidString: 90b71bd5579706248ad2a17c69c8a7d9
+  m_Entries:
+  - m_Id: 292209299456
+    m_Key: Battle/CanvasUI/BattleBase/Footer/BtnField/MagicBtn/BtnText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 383036952576
+    m_Key: Battle/CanvasUI/BattleBase/Footer/BtnField/SummonBtn/BtnText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 469678690304
+    m_Key: Battle/CanvasUI/BattleBase/Footer/BtnField/JewelBtn/BtnText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 544819646464
+    m_Key: Battle/CanvasUI/BattleBase/Footer/BtnField/boostBtn/BtnText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756250316800
+    m_Key: Battle/CanvasUI/BattleBase/Footer/FooterText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1756751204352
+    m_Key: Battle/CanvasUI/BattleBase/Header/EnemyLevel/EnemyLvText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1954298728448
+    m_Key: Battle/CanvasUI/BattleBase/Header/FairyField/Fairy/TapText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2064856387584
+    m_Key: Battle/CanvasUI/BattleBase/Header/FairyField/ReloadObj/ReloadText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2177515393024
+    m_Key: Battle/CanvasUI/BattleBase/Header/DailyBonusField/DailyBonus/TapText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353123252572160
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/UnitUpBtn/coment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353235718639616
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/BuffText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353552581529600
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/FireArrow/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353635947515904
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/FireArrow/Button/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 354092099047424
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Seal/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 354818128875520
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Seal/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355084102275072
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/CriticalRate/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355216747139072
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/CriticalRate/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355600848916480
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/CriticalDamage/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355660336730112
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/CriticalDamage/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355940587540480
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/FairyCall/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355997839790080
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/FairyCall/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356372449857536
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/AttackBuff/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356434622025728
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/AttackBuff/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356543028006912
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Bless/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356637592784896
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Bless/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357634142638080
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Prestige/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358036007292928
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Prestige/Comment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358737554968576
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelMagic/ScrollViewMagic/Viewport/Content/Prestige/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672632882597888
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/BuffText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672975855030272
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673273705140224
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (1)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673392949202944
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (2)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673484561190912
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (3)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673586918985728
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (4)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673659849543680
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (5)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673733862232064
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (6)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673808558592000
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (7)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673882051186688
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (8)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673976204922880
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (9)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674266127798272
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/Image
+      (10)/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679678747086848
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelSummon/ScrollViewSummon/Viewport/Content/ImageChoco/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812101249634304
+    m_Key: Battle/CanvasUI/BattleBase/Footer/EventField/EventBtn/TapText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3521254519214080
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/BuffText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3521339458064384
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/SubText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523345199403008
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/Panel/TextSum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523433980235776
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/Bahamut/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523541954203648
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/Bahamut/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524002513948672
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/Bahamut/Button/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524105698021376
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/BahaSize/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524175705149440
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/BahaSize/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524360011255808
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/BahaSpeed/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524424234438656
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/BahaSpeed/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524866339246080
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/FastFairy/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3525854693429248
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/FastFairy/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526016987828224
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/TargetRock/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526123858694144
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/TargetRock/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526357418512384
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/Fashion/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526527929552896
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/Fashion/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3541539062550528
+    m_Key: Battle/CanvasUI/BattleBase/CreditPanelObj/Panel/CreditPanel/Credit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623223225225216
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623291416219648
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/SE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623371510648832
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/OtherBtn/Text
+      (TMP)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623432881704960
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/SNSBtn/Text
+      (TMP)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623496240861184
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/ReviewBtn/Text
+      (TMP)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623551244963840
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/CreditBtn/Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623672368074752
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/ClaimBtn/Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3624539540426752
+    m_Key: Battle/CanvasUI/BattleBase/SettingPanelObj/Panel/SettingPanel/FAQBtn/Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3791773038546944
+    m_Key: Battle/CanvasUI/BattleBase/BossText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6458332731150336
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/HeartChoco/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6458864782807040
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/HeartChoco/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464035407532032
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464173362384896
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/FairyBonusBase/sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464244321619968
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/OfflineBonusBase/sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464313317920768
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/EventBonusBase/sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464403155718144
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476356242640896
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/GetBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476472928178176
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/AdBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476836054241280
+    m_Key: Battle/CanvasUI/BattleBase/FairyPanelObj/Panel/FairyPanel/AdBtn/AdText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6482813386231808
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingBtn/Text
+      (TMP)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485187278409728
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485241707892736
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingPanel/Title
+      (1)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485370657574912
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingPanel/Title
+      (2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485450898804736
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingPanel/Title
+      (3)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485611150577664
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/RankingBtn/Text
+      (TMP) 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062744171483136
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/OverkillSkip/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9063701303267328
+    m_Key: Battle/CanvasUI/BattleBase/EventPanelObj/Panel/EventPanel/ScrollViewEvent/Viewport/Content/OverkillSkip/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11409944100737024
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Garnet/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410032793489408
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Garnet/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410650396364800
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Amethyst/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410753618186240
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Amethyst/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410902276902912
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/BuffText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11411767989637120
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Aquamarine/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11411860876693504
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Aquamarine/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11412546750255104
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Diamond/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11412629499678720
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Diamond/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413165930188800
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Emerald/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413240882401280
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Emerald/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413463075655680
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Pearl/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413523498799104
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Pearl/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413681775054848
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Ruby/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413738507210752
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Ruby/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413939649253376
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Peridot/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414053298114560
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Peridot/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414183770329088
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Sapphire/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414237193179136
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Sapphire/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414398766157824
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Opal/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414463316496384
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Opal/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414588709408768
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Topaz/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414649686200320
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Topaz/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414753226788864
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Turquoise/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414809896030208
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Turquoise/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415060379865088
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Lapislazuli/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415120450686976
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Lapislazuli/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415436655071232
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/RedTopaz/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415552367529984
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Moonstone/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415781313613824
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/ImperialTopaz/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11416051498094592
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/RedTopaz/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11417750761639936
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Moonstone/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11419202884210688
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/ImperialTopaz/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11565015941779456
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Zircon/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11565194354888704
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Zircon/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796502103232512
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/RedTopaz/Secret/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796610588905472
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Moonstone/Secret/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796671238541312
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/Zircon/Secret/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796726393638912
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelJewel/ScrollViewJewel/Viewport/Content/ImperialTopaz/Secret/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219304262275072
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219430074617856
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219516452114432
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text1 (1)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219596861116416
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219730365812736
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219829573685248
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219908107833344
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220028190756864
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/HeartArea/Text6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220114576642048
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/CrystalText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220221103575040
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/SesonalText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220448346771456
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/LegacyText6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17674673462972416
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text1 (2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17674782896558080
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text1 (3)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17684901562683392
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Boost1/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685083226378240
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Boost2/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685359916224512
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/BuffText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685572047343616
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/HyperBoost/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685674153480192
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/HyperBoost/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17686670556532736
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/JewelBox/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17686737304686592
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/JewelBox/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17687434750332928
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/TargetRock/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17687500747706368
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/TargetRock/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755403421487104
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/OverkillSkip/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755495914278912
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/OverkillSkip/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755776542576640
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/OverkillSkip/Sub
+      (1)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25972280840949760
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/JewelStack/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26020016105721856
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/JewelStack/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26021600457920512
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/ConnectTime/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26021897502724096
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/ConnectTime/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31822225250717696
+    m_Key: Battle/CanvasUI/BattleBase/HardInfoPanelObj/Panel/HardInfoPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31823848727384064
+    m_Key: Battle/CanvasUI/BattleBase/HardInfoPanelObj/Panel/HardInfoPanel/YesBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31827746955464704
+    m_Key: Battle/CanvasUI/BattleBase/HardModePanelObj/Panel/HardModePanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31828287672553472
+    m_Key: Battle/CanvasUI/BattleBase/HardModePanelObj/Panel/HardModePanel/GoBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32225456414003200
+    m_Key: Battle/CanvasUI/BattleBase/MemoryPanelObj/Panel/MemoryPanel/Text1Hard
+      (6)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32536040607059968
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Bahamut/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32536600890576896
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Bahamut/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32538117362159616
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/WhimBoost/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32538529662242816
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/WhimBoost/Sub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32618367953670144
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Boost3/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32866468819898368
+    m_Key: Battle/CanvasUI/BattleBase/WhimBoostPanelObj/Panel/WhimBoostPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867443408375808
+    m_Key: Battle/CanvasUI/BattleBase/FinishPanelObj/Panel/FinishPanel/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867699638407168
+    m_Key: Battle/CanvasUI/BattleBase/FinishPanelObj/Panel/FinishPanel/YesBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867777132367872
+    m_Key: Battle/CanvasUI/BattleBase/FinishPanelObj/Panel/FinishPanel/NoBtn/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67977790850863104
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Fashion/Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67978015736860672
+    m_Key: Battle/CanvasUI/BattleBase/BuffPanelObj/BuffPanelBoost/ScrollView/Viewport/Content/Fashion/Sub
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 679347010863628312
+  references:
+    version: 2
+    RefIds:
+    - rid: 679347010863628312
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1706107691951

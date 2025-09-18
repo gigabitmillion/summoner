@@ -1,0 +1,796 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: New Table_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 90b71bd5579706248ad2a17c69c8a7d9, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 292209299456
+    m_Localized: Magic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 383036952576
+    m_Localized: Summon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 469678690304
+    m_Localized: Jewel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 544819646464
+    m_Localized: Boost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756250316800
+    m_Localized: Upgrade Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1756751204352
+    m_Localized: Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1954298728448
+    m_Localized: Tap for Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2064856387584
+    m_Localized: for next Fairy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2177515393024
+    m_Localized: Daily Bon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353123252572160
+    m_Localized: FireArrow Lv.up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353235718639616
+    m_Localized: Magic Upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353552581529600
+    m_Localized: Fire Arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353635947515904
+    m_Localized: Level up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 354092099047424
+    m_Localized: Seal Monster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 354818128875520
+    m_Localized: Low lv monsters no longer spawn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355084102275072
+    m_Localized: Critical Rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355216747139072
+    m_Localized: Enhance Arrow's Critical hit rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355600848916480
+    m_Localized: Critical Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355660336730112
+    m_Localized: Enhance Arrow Critical multiplier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355940587540480
+    m_Localized: Fairy Call
+    m_Metadata:
+      m_Items: []
+  - m_Id: 355997839790080
+    m_Localized: lucky fairy appear at intervals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356372449857536
+    m_Localized: Attack Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356434622025728
+    m_Localized: Enhance all damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356543028006912
+    m_Localized: Bless of Summons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356637592784896
+    m_Localized: Enhance Arrow in propotion to summons damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 357634142638080
+    m_Localized: Prestige
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358036007292928
+    m_Localized: 'Condition: Arrow Lv.100'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358737554968576
+    m_Localized: 'Depending on Jewels and summons lv,
+
+      Add stutas and restart
+      from lv 1.
+
+      You can proceed more efficiently.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672632882597888
+    m_Localized: Summons Upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 672975855030272
+    m_Localized: Dragon Puppy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673273705140224
+    m_Localized: Moonlight Rabit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673392949202944
+    m_Localized: Crystal Fox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673484561190912
+    m_Localized: Forest Guardian Owl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673586918985728
+    m_Localized: Flower Spilit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673659849543680
+    m_Localized: Stardust Cat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673733862232064
+    m_Localized: Magical Koala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673808558592000
+    m_Localized: Dreaming Pegasus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673882051186688
+    m_Localized: Flame Salamander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 673976204922880
+    m_Localized: Galaxy Whale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674266127798272
+    m_Localized: Hope Phoenix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 679678747086848
+    m_Localized: Melting chocolate Bahamut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812101249634304
+    m_Localized: Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3521254519214080
+    m_Localized: Seasonal Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3521339458064384
+    m_Localized: "Period:2/5\uFF5E2/29\nthe Fairy of Fortune will bring heart chocolates.\ncan
+      unlock limited-time beta features per chocos. \nAlmost of features will be
+      lost when the event ends."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523345199403008
+    m_Localized: Sum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523433980235776
+    m_Localized: Get New Beast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3523541954203648
+    m_Localized: 'Acquire the limited-
+
+      timeevent beast,
+
+      Melting Choco
+      Bahamut.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524002513948672
+    m_Localized: Level up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524105698021376
+    m_Localized: Size UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524175705149440
+    m_Localized: 'Bahamut will
+
+      grow larger'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524360011255808
+    m_Localized: Speed UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524424234438656
+    m_Localized: 'Bahamut will
+
+      speed up'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3524866339246080
+    m_Localized: Fast Fairy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3525854693429248
+    m_Localized: 'Fairy Call is unlocked
+
+      from Level 1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526016987828224
+    m_Localized: Target Rock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526123858694144
+    m_Localized: 'When you tap witch,
+
+      arrows fly towards
+
+      the enemy
+      boss'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526357418512384
+    m_Localized: Fairy Fashion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3526527929552896
+    m_Localized: 'Fashion change via Fairy Tap
+
+      remains accessible post-event
+
+      but
+      only obtainable
+
+      during the event'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3541539062550528
+    m_Localized: "Development:\n  Gigabit\nMaterialks: \n  \u30E6\u30FC\u30D5\u30EB\u30AB\n 
+      \u52B9\u679C\u97F3\u30E9\u30DC\n  \u4E03\u4E09\u3086\u304D\u306E\u30A2\u30C8\u30EA\u30A8\n 
+      RPG Maker Unite\n  \u30AF\u30EC\u30A4\u30B9SHOP"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623223225225216
+    m_Localized: Game Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623291416219648
+    m_Localized: SE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623371510648832
+    m_Localized: Other Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623432881704960
+    m_Localized: Social
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623496240861184
+    m_Localized: Review
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623551244963840
+    m_Localized: Credit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3623672368074752
+    m_Localized: Report a bug
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3624539540426752
+    m_Localized: FAQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3791773038546944
+    m_Localized: "\uFF22\uFF2F\uFF33\uFF33"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6458332731150336
+    m_Localized: Heart of Choco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6458864782807040
+    m_Localized: 'Summons Heart effects
+
+      increase by 1% per 10pcs
+
+      of
+      choco held.(Max +100%)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464035407532032
+    m_Localized: Gift from Fairy!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464173362384896
+    m_Localized: Fairy Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464244321619968
+    m_Localized: Offline Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464313317920768
+    m_Localized: Seasonal Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6464403155718144
+    m_Localized: 'After learning Fairy Call, bonus for
+
+      time the app was closed
+      are added.
+
+
+
+      Watching ads triples bonuses and
+
+      gives a chance
+      to earn Jewel,
+
+      with odds increasing with
+
+      Jewel Diamond possession.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476356242640896
+    m_Localized: 'Get this
+
+      Bonus'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476472928178176
+    m_Localized: 'Increase Bonus
+
+      by watching Ads'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6476836054241280
+    m_Localized: Displaying ads may take some time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6482813386231808
+    m_Localized: Ranking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485187278409728
+    m_Localized: Ranking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485241707892736
+    m_Localized: Your Choco Ranking is...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485370657574912
+    m_Localized: .
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485450898804736
+    m_Localized: .
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485611150577664
+    m_Localized: Ranking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9062744171483136
+    m_Localized: Overkill Skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9063701303267328
+    m_Localized: "defeat the high lv enemy\nwith a single strike, \nskip the next
+      level.\n(except Boss)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11409944100737024
+    m_Localized: Garnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410032793489408
+    m_Localized: Enhance FireArrow's ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410650396364800
+    m_Localized: Amethyst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410753618186240
+    m_Localized: Decrease enemy's HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11410902276902912
+    m_Localized: Jewels (Permanent effect)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11411767989637120
+    m_Localized: Aquamarine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11411860876693504
+    m_Localized: Increased coins held after prestige
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11412546750255104
+    m_Localized: Diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11412629499678720
+    m_Localized: Acquire jewel from fairy with a certain probability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413165930188800
+    m_Localized: Emerald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413240882401280
+    m_Localized: Increased offline bonus coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413463075655680
+    m_Localized: Pearl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413523498799104
+    m_Localized: Increased daily login bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413681775054848
+    m_Localized: Ruby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413738507210752
+    m_Localized: Enhance critical damage of Fire Arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11413939649253376
+    m_Localized: Peridot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414053298114560
+    m_Localized: Decrease costs for Lv.up summoned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414183770329088
+    m_Localized: Sapphire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414237193179136
+    m_Localized: Increased critical rate of Fire Arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414398766157824
+    m_Localized: Opal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414463316496384
+    m_Localized: Decrease costs for Lv.up FireArrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414588709408768
+    m_Localized: Topaz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414649686200320
+    m_Localized: Enhance summoned ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414753226788864
+    m_Localized: Turquoise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11414809896030208
+    m_Localized: Increased coins acquired from enemys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415060379865088
+    m_Localized: Lapislazuli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415120450686976
+    m_Localized: Increase bonus from fairy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415436655071232
+    m_Localized: RedTopaz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415552367529984
+    m_Localized: Moonstone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11415781313613824
+    m_Localized: ImperialTopaz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11416051498094592
+    m_Localized: Increased ATK of a lv500 summoned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11417750761639936
+    m_Localized: Size up of a lv500 summoned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11419202884210688
+    m_Localized: Increased ATK of a lv500 summoned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11565015941779456
+    m_Localized: Zircon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11565194354888704
+    m_Localized: Enhance summoned ATK per crystal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796502103232512
+    m_Localized: drop from over Lv100 boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796610588905472
+    m_Localized: drop from over Lv100 boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796671238541312
+    m_Localized: drop from over Lv100 boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14796726393638912
+    m_Localized: drop from over Lv200 boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219304262275072
+    m_Localized: Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219430074617856
+    m_Localized: 'Max Enemy Lv:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219516452114432
+    m_Localized: 'MaxSkipLv:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219596861116416
+    m_Localized: 'Max Coin:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219730365812736
+    m_Localized: 'Max Damage:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219829573685248
+    m_Localized: 'Prestige Count:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219908107833344
+    m_Localized: 'Jewel Lv Total:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220028190756864
+    m_Localized: 'Summoned Heart:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220114576642048
+    m_Localized: "Crystal Sum:\u3000"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220221103575040
+    m_Localized: "Seasonal Event:\u3000"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220448346771456
+    m_Localized: Regacy Player(playing before ver1.30)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17674673462972416
+    m_Localized: 'Double:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17674782896558080
+    m_Localized: 'Triple:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17684901562683392
+    m_Localized: All attack power is doubled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685083226378240
+    m_Localized: 'Coins from defeating enemies
+
+      are doubled'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685359916224512
+    m_Localized: Boost Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685572047343616
+    m_Localized: Hyper Boost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17685674153480192
+    m_Localized: 'Quadruple the effect of
+
+      the next activated boost'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17686670556532736
+    m_Localized: Jewel Box
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17686737304686592
+    m_Localized: 'get one random jewel
+
+      from all jewels'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17687434750332928
+    m_Localized: Target Rock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17687500747706368
+    m_Localized: "When tapping the witch, \nattack the highest-level enemy\nwith
+      a Fire Arrow"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755403421487104
+    m_Localized: Overkill Skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755495914278912
+    m_Localized: "When defeating the highest lv enemy with\n a single strike, skip
+      to the next level(bosses cannot be skipped"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17755776542576640
+    m_Localized: 'When defeating an enemy in single strike with damage
+
+      that
+      is a multiple of the level (Lv) of Overkill Skip,
+
+      skip levels equal
+      to the Lv.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25972280840949760
+    m_Localized: JewelStack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26020016105721856
+    m_Localized: "\u7372\u5F97\u3057\u305F\u9B54\u77F3\u3092\u958B\u5C01\u305B\u305A\u4EEE\u7F6E\u304D\u3057\n\u9B54\u77F3\u30E1\u30CB\u30E5\u30FC\u306E\u4E0A\u306B\u30B9\u30BF\u30C3\u30AF\u3059\u308B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26021600457920512
+    m_Localized: Connect Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26021897502724096
+    m_Localized: 'No interruption
+
+      in consecutive login days'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31822225250717696
+    m_Localized: 'Clearing Level 300
+
+      unlocks Hard Mode!!
+
+      After prestige,
+      be able
+
+      to select Hard Mode!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31823848727384064
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31827746955464704
+    m_Localized: "By clearing Level 300, \nHard Mode has been unlocked.\r\nenemy
+      HP increases more sharply\nand regenerates over time.\r\nmore difficult to
+      progress.\nWould you like to enter Hard Mode?\r\nYou can enter once a day without\nwatching
+      an advertisement."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31828287672553472
+    m_Localized: 'Enter to
+
+      HARD'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32225456414003200
+    m_Localized: 'Max Enemy Lv(Hard):'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32536040607059968
+    m_Localized: Help Summon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32536600890576896
+    m_Localized: 'Summon Melty Choco Bahamut
+
+      until prestige'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32538117362159616
+    m_Localized: Whim Booster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32538529662242816
+    m_Localized: 'randomly selected summon''s ATK is
+
+      multiplied by 10.  usage
+      3 times.
+
+      The effect is reset upon prestige'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32618367953670144
+    m_Localized: Critical rate is doubled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32866468819898368
+    m_Localized: Boost!!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867443408375808
+    m_Localized: Quit tha Game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867699638407168
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32867777132367872
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67977790850863104
+    m_Localized: FairyFashio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67978015736860672
+    m_Localized: 'Fairy Tap allows you
+
+      to change fairy costumes'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

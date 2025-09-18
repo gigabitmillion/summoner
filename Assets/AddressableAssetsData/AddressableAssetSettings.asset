@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: f844cbdb894b53347a31903dca8d9774
+  m_CachedHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 500
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_ShaderBundleNaming: 0
+  m_ShaderBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 
+  m_RemoteCatalogLoadPath:
+    m_Id: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: 
+  m_GroupAssets:
+  - {fileID: 11400000, guid: 5f51e1239ee00eb43a7186bee1acb67c, type: 2}
+  - {fileID: 11400000, guid: 39ce89ddb70e6de4c81adf647c0f8b78, type: 2}
+  - {fileID: 11400000, guid: e832f944c11c4c74bbaf78048fdb3c8b, type: 2}
+  - {fileID: 11400000, guid: af301b9f45100fd47b01815375af4a60, type: 2}
+  - {fileID: 11400000, guid: dc2de39656619954594e7d3b0a019d70, type: 2}
+  - {fileID: 11400000, guid: d3bac52e2c4c5f041b7579346105b9d1, type: 2}
+  - {fileID: 11400000, guid: 95acfe72b2d964246b88683ce0a8850b, type: 2}
+  m_BuildSettings:
+    m_CompileScriptsInVirtualMode: 0
+    m_CleanupStreamingAssetsAfterBuilds: 1
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: 95c081683acf6e241a44b11600eab6bc
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 6d80cede68942ce429178b0c40c5d125
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: c72fed9f260f97c4ba5812094634ebe2
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 901fde16c3d161b4f92cc69791ab308e
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: be7cb5cee6c885749b498ea8a9287cba
+        m_Value: ServerData/[BuildTarget]
+      - m_Id: 7f8f203b0d3ce664b970115420cf5f2a
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+    m_ProfileEntryNames:
+    - m_Id: 6d80cede68942ce429178b0c40c5d125
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: c72fed9f260f97c4ba5812094634ebe2
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 901fde16c3d161b4f92cc69791ab308e
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: be7cb5cee6c885749b498ea8a9287cba
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 7f8f203b0d3ce664b970115420cf5f2a
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - Locale
+    - Locale-en
+    - Preload
+    - Locale-ja
+    - Locale-ko
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 1d2f8d9d03bd5bb4db3d55ab4aa12b40, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 3
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 1ed2f2f5abee09e41b7efc5f27b5779d, type: 2}
+  - {fileID: 11400000, guid: 9174eee1cad174b4592afce92d81b373, type: 2}
+  - {fileID: 11400000, guid: 4d3d20b7f3d03fb49ab8985eca38769b, type: 2}
+  - {fileID: 11400000, guid: f471392e51ae3a04c8663a82bb556d8f, type: 2}
+  m_ActiveProfileId: 95c081683acf6e241a44b11600eab6bc
+  m_HostingServicesManager:
+    m_HostingServiceInfos: []
+    m_Settings: {fileID: 11400000}
+    m_NextInstanceId: 0
+    m_RegisteredServiceTypeRefs: []

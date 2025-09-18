@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "815707201155",
+    "project_id": "summoner-c2fb5",
+    "storage_bucket": "summoner-c2fb5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815707201155:ios:a50fea13e34ce0f57205b6",
+        "android_client_info": {
+          "package_name": "com.gigabit.WhimSummon"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCg45CjE1PiVKzvzYASXGKVjgi8GThQm8"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
